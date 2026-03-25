@@ -1,0 +1,31 @@
+appId: com.fleeteos.setup
+productName: Fleet-EOS Setup
+directories:
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+extraMetadata:
+  main: electron/main.js
+win:
+  target:
+    - nsis
+  icon: assets/icon.png
+  signAndEditExecutable: false
+mac:
+  target:
+    - dmg
+  category: public.app-category.business
+  icon: assets/icon.png
+linux:
+  target:
+    - AppImage
+  icon: assets/icon.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+publish:
+  - provider: github
+    owner: fleeteos
+    repo: fleet-eos-setup

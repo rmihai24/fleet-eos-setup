@@ -1,0 +1,6 @@
+chargePointId,vendor,model,powerKw,connectors,latitude,longitude,ocppVersion
+EBP-CP-101,ABB,Terra AC,22,2,41.6488,-0.8891,1.6J
+EBP-CP-102,Schneider,EVlink Pro AC,22,2,41.6490,-0.8889,1.6J
+EBP-CP-103,Wallbox,Commander 2,22,1,41.6492,-0.8886,1.6J
+EBP-CP-104,Tritium,RTM75,75,2,41.6494,-0.8883,1.6J
+EBP-CP-105,Kempower,Satellite,120,2,41.6496,-0.8880,1.6J

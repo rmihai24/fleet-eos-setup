@@ -1,0 +1,6 @@
+busId,matricula,modelo,capacidadBateriaKwh,socInicial,autonomiaKm,turno
+EBP-BUS-101,3401MBC,Irizar ie bus,450,78,290,manana
+EBP-BUS-102,3402MBC,Solaris Urbino 12 electric,350,54,220,tarde
+EBP-BUS-103,3403MBC,Mercedes eCitaro,300,41,185,noche
+EBP-BUS-104,3404MBC,Yutong E12,385,67,250,manana
+EBP-SHUTTLE-01,3405MBC,Switch EiV12,320,33,170,24h
